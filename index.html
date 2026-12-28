@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conheça os episódios de entrevista do projeto Cultura Acará e assista no YouTube.">
+  <meta name="theme-color" content="#123a31">
+  <title>Entrevistas | Cultura Acará</title>
+  <style>
+    :root { color-scheme: light; --ink:#16352e; --muted:#52665f; --green:#123a31; --lime:#d7f36a; --paper:#f6f6ef; --line:#dce4d9; }
+    * { box-sizing:border-box; } html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:system-ui,-apple-system,"Segoe UI",sans-serif; line-height:1.55; }
+    a { color:inherit; }
+    .hero { background:var(--green); color:#fff; padding:24px max(24px,calc((100% - 1080px)/2)) 72px; }
+    nav { max-width:1080px; margin:auto; display:flex; justify-content:space-between; align-items:center; gap:20px; }
+    .brand { font-weight:800; letter-spacing:.04em; text-decoration:none; }
+    nav a:last-child { color:#fff; text-underline-offset:4px; }
+    .hero-inner { max-width:1080px; margin:70px auto 0; }
+    .eyebrow { color:var(--lime); font-size:.8rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase; }
+    h1 { max-width:760px; margin:12px 0 16px; font-size:clamp(2.5rem,7vw,5.3rem); line-height:.98; letter-spacing:-.055em; }
+    .intro { max-width:620px; color:#dce9e3; font-size:1.1rem; }
+    .count { display:inline-flex; align-items:center; gap:10px; margin-top:22px; padding:10px 15px; border:1px solid #ffffff50; border-radius:99px; }
+    .count strong { color:var(--lime); font-size:1.2rem; }
+    main { max-width:1080px; margin:-30px auto 0; padding:0 24px 70px; }
+    .toolbar { display:flex; flex-wrap:wrap; align-items:end; justify-content:space-between; gap:16px; margin-bottom:20px; }
+    .toolbar p { margin:0; color:var(--muted); }
+    label { font-weight:700; display:block; margin-bottom:6px; }
+    input { width:min(100%,360px); padding:12px 14px; border:1px solid #bdcbbf; border-radius:10px; background:#fff; color:var(--ink); font:inherit; }
+    input:focus { outline:3px solid #b2d4c3; outline-offset:2px; }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+    .episode { min-height:170px; display:flex; flex-direction:column; align-items:flex-start; padding:22px; border:1px solid var(--line); border-radius:16px; background:white; box-shadow:0 5px 18px #173b2b0a; }
+    .episode-number { color:#658073; font-size:.78rem; font-weight:800; letter-spacing:.1em; }
+    .episode h2 { margin:8px 0 18px; font-size:1.08rem; line-height:1.35; }
+    .watch { margin-top:auto; display:inline-flex; gap:8px; align-items:center; padding:9px 13px; border-radius:8px; background:var(--green); color:white; font-size:.9rem; font-weight:700; text-decoration:none; }
+    .watch:hover { background:#24594a; } .watch:focus-visible,nav a:focus-visible { outline:3px solid #90c7a8; outline-offset:3px; }
+    #empty { display:none; padding:28px; text-align:center; color:var(--muted); }
+    footer { padding:28px 24px; border-top:1px solid var(--line); color:var(--muted); text-align:center; font-size:.92rem; }
+    footer a { text-underline-offset:3px; }
+    @media(max-width:650px) { .hero { padding-bottom:58px; } .hero-inner { margin-top:52px; } .grid { grid-template-columns:1fr; } main { padding-inline:16px; } nav { padding-inline:16px; } .episode { min-height:145px; } }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <nav aria-label="Navegação principal"><a class="brand" href="#inicio">CULTURA ACARÁ</a><a href="#episodios">Ver episódios ↓</a></nav>
+    <div class="hero-inner" id="inicio">
+      <div class="eyebrow">Vozes, histórias e cultura</div>
+      <h1>Conversas que valorizam a cultura de Acará.</h1>
+      <p class="intro">Reunimos nesta página episódios de entrevista publicados no canal Cultura Acará. Escolha um episódio e assista pelo YouTube.</p>
+      <div class="count"><strong>23</strong> episódios encontrados na seção “Ao vivo”</div>
+    </div>
+  </header>
+  <main id="episodios">
+    <div class="toolbar">
+      <p>Os vídeos abrem em uma nova aba no YouTube.</p>
+      <div><label for="search">Buscar episódio</label><input id="search" type="search" placeholder="Digite um nome ou título…" autocomplete="off"></div>
+    </div>
+    <section class="grid" id="episode-list" aria-label="Lista de episódios">
+        <article class="episode" data-title="entrevista com sofia aido — podyeeeh">
+          <span class="episode-number">01</span>
+          <h2>Entrevista com Sofia Aido — Podyeeeh</h2>
+          <a class="watch" href="https://www.youtube.com/watch?v=LVb0oD3-JFo" target="_blank" rel="noopener noreferrer" aria-label="Assistir: Entrevista com Sofia Aido — Podyeeeh">Assistir no YouTube <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="episode" data-title="entrevista com maura costa">
+          <span class="episode-number">02</span>
+          <h2>Entrevista com Maura Costa</h2>
+          <a class="watch" href="https://www.youtube.com/watch?v=nsBqxDVW3YE" target="_blank" rel="noopener noreferrer" aria-label="Assistir: Entrevista com Maura Costa">Assistir no YouTube <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="episode" data-title="entrevista com peixinho samurái">
+          <span class="episode-number">03</span>
+          <h2>Entrevista com Peixinho samurái</h2>
+          <a class="watch" href="https://www.youtube.com/watch?v=UhKEgHlVUzU" target="_blank" rel="noopener noreferrer" aria-label="Assistir: Entrevista com Peixinho samurái">Assistir no YouTube <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="episode" data-title="entrevista com lucas goes">
+          <span class="episode-number">04</span>
+          <h2>Entrevista com Lucas Goes</h2>
+          <a class="watch" href="https://www.youtube.com/watch?v=1PEyCqzwIJc" target="_blank" rel="noopener noreferrer" aria-label="Assistir: Entrevista com Lucas Goes">Assistir no YouTube <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="episode" data-title="entrevista com alandeik">
+          <span class="episode-number">05</span>
+          <h2>Entrevista com Alandeik</h2>
+          <a class="watch" href="https://www.youtube.com/watch?v=1kDFDK4cxIk" target="_blank" rel="noopener noreferrer" aria-label="Assistir: Entrevista com Alandeik">Assistir no YouTube <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="episode" data-title="entrevista com inalda matsumura lima">
+          <span class="episode-number">06</span>
+          <h2>Entrevista com Inalda Matsumura Lima</h2>
+          <a class="watch" href="https://www.youtube.com/watch?v=zQdjslill0c" target="_blank" rel="noopener noreferrer" aria-label="Assistir: Entrevista com Inalda Matsumura Lima">Assistir no YouTube <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="episode" data-title="entrevista com a secretária de cultura tatiane pimentel">
+          <span class="episode-number">07</span>
+          <h2>Entrevista com a Secretária de Cultura Tatiane Pimentel</h2>
+          <a class="watch" href="https://www.youtube.com/watch?v=wJfZiBDWdb8" target="_blank" rel="noopener noreferrer" aria-label="Assistir: Entrevista com a Secretária de Cultura Tatiane Pimentel">Assistir no YouTube <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="episode" data-title="entrevista com margareth e saruê">
+          <span class="episode-number">08</span>
+          <h2>Entrevista com Margareth e Saruê</h2>
+          <a class="watch" href="https://www.youtube.com/watch?v=S935vDgETP4" target="_blank" rel="noopener noreferrer" aria-label="Assistir: Entrevista com Margareth e Saruê">Assistir no YouTube <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="episode" data-title="entrevista com o vereador professor edvard">
+          <span class="episode-number">09</span>
+          <h2>Entrevista com o vereador Professor Edvard</h2>
+          <a class="watch" href="https://www.youtube.com/watch?v=HIKWc_Xwggs" target="_blank" rel="noopener noreferrer" aria-label="Assistir: Entrevista com o vereador Professor Edvard">Assistir no YouTube <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="episode" data-title="entrevista com o vereador ieslei vieira">
+          <span class="episode-number">10</span>
+          <h2>Entrevista com o Vereador Ieslei Vieira</h2>
+          <a class="watch" href="https://www.youtube.com/watch?v=1o72IzyEeAQ" target="_blank" rel="noopener noreferrer" aria-label="Assistir: Entrevista com o Vereador Ieslei Vieira">Assistir no YouTube <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="episode" data-title="entrevista com o vereador pastor joá">
+          <span class="episode-number">11</span>
+          <h2>Entrevista com o Vereador Pastor Joá</h2>
+          <a class="watch" href="https://www.youtube.com/watch?v=CHJfUKFKXyM" target="_blank" rel="noopener noreferrer" aria-label="Assistir: Entrevista com o Vereador Pastor Joá">Assistir no YouTube <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="episode" data-title="entrevista com o vereador ieca damasceno">
+          <span class="episode-number">12</span>
+          <h2>Entrevista com o Vereador Ieca Damasceno</h2>
+          <a class="watch" href="https://www.youtube.com/watch?v=2JgIYnyUE0Y" target="_blank" rel="noopener noreferrer" aria-label="Assistir: Entrevista com o Vereador Ieca Damasceno">Assistir no YouTube <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="episode" data-title="entrevista com o vereador dr wanderson">
+          <span class="episode-number">13</span>
+          <h2>Entrevista com o vereador Dr Wanderson</h2>
+          <a class="watch" href="https://www.youtube.com/watch?v=Bfupq3EtlOA" target="_blank" rel="noopener noreferrer" aria-label="Assistir: Entrevista com o vereador Dr Wanderson">Assistir no YouTube <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="episode" data-title="entrevista cm o vereador vitor trindade">
+          <span class="episode-number">14</span>
+          <h2>Entrevista cm o vereador Vitor Trindade</h2>
+          <a class="watch" href="https://www.youtube.com/watch?v=uR1qJW-_uh8" target="_blank" rel="noopener noreferrer" aria-label="Assistir: Entrevista cm o vereador Vitor Trindade">Assistir no YouTube <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="episode" data-title="entrevista com o vereador mota junior.">
+          <span class="episode-number">15</span>
+          <h2>Entrevista com o vereador Mota Junior.</h2>
+          <a class="watch" href="https://www.youtube.com/watch?v=PLj0r1tINUs" target="_blank" rel="noopener noreferrer" aria-label="Assistir: Entrevista com o vereador Mota Junior.">Assistir no YouTube <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="episode" data-title="entrevista com vereador zico">
+          <span class="episode-number">16</span>
+          <h2>Entrevista com Vereador Zico</h2>
+          <a class="watch" href="https://www.youtube.com/watch?v=DaSNM2LykUU" target="_blank" rel="noopener noreferrer" aria-label="Assistir: Entrevista com Vereador Zico">Assistir no YouTube <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="episode" data-title="entrevista com o vice prefeito yuri faro.">
+          <span class="episode-number">17</span>
+          <h2>Entrevista com o vice Prefeito Yuri Faro.</h2>
+          <a class="watch" href="https://www.youtube.com/watch?v=N6-xUQFY_Ak" target="_blank" rel="noopener noreferrer" aria-label="Assistir: Entrevista com o vice Prefeito Yuri Faro.">Assistir no YouTube <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="episode" data-title="entrevista com eliel rabelo">
+          <span class="episode-number">18</span>
+          <h2>Entrevista com Eliel Rabelo</h2>
+          <a class="watch" href="https://www.youtube.com/watch?v=oto879_XWXk" target="_blank" rel="noopener noreferrer" aria-label="Assistir: Entrevista com Eliel Rabelo">Assistir no YouTube <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="episode" data-title="entrevista com o prefeito pedrinho da balsa">
+          <span class="episode-number">19</span>
+          <h2>Entrevista com o Prefeito Pedrinho da Balsa</h2>
+          <a class="watch" href="https://www.youtube.com/watch?v=355rm0dJjxk" target="_blank" rel="noopener noreferrer" aria-label="Assistir: Entrevista com o Prefeito Pedrinho da Balsa">Assistir no YouTube <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="episode" data-title="entrevista com maximiniano">
+          <span class="episode-number">20</span>
+          <h2>Entrevista com Maximiniano</h2>
+          <a class="watch" href="https://www.youtube.com/watch?v=BVcDtEpcxeY" target="_blank" rel="noopener noreferrer" aria-label="Assistir: Entrevista com Maximiniano">Assistir no YouTube <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="episode" data-title="entrevista com o secretário de assistencia social rudá lima">
+          <span class="episode-number">21</span>
+          <h2>Entrevista com o SECRETÁRIO DE ASSISTENCIA SOCIAL RUDÁ LIMA</h2>
+          <a class="watch" href="https://www.youtube.com/watch?v=h175Dykat6o" target="_blank" rel="noopener noreferrer" aria-label="Assistir: Entrevista com o SECRETÁRIO DE ASSISTENCIA SOCIAL RUDÁ LIMA">Assistir no YouTube <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="episode" data-title="entrevista com a secretária carla portal">
+          <span class="episode-number">22</span>
+          <h2>Entrevista com a Secretária Carla Portal</h2>
+          <a class="watch" href="https://www.youtube.com/watch?v=Ig83ZifuzdY" target="_blank" rel="noopener noreferrer" aria-label="Assistir: Entrevista com a Secretária Carla Portal">Assistir no YouTube <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="episode" data-title="entrevista com diogo oliveira">
+          <span class="episode-number">23</span>
+          <h2>entrevista com Diogo oliveira</h2>
+          <a class="watch" href="https://www.youtube.com/watch?v=zxnA1nIzoZg" target="_blank" rel="noopener noreferrer" aria-label="Assistir: entrevista com Diogo oliveira">Assistir no YouTube <span aria-hidden="true">↗</span></a>
+        </article>
+    </section>
+    <p id="empty" role="status">Nenhum episódio corresponde à busca.</p>
+  </main>
+  <footer>Conteúdo em vídeo publicado no canal <a href="https://www.youtube.com/@culturaacara815" target="_blank" rel="noopener noreferrer">Cultura Acará no YouTube ↗</a>.</footer>
+  <script>
+    const search = document.querySelector('#search');
+    const episodes = [...document.querySelectorAll('.episode')];
+    const empty = document.querySelector('#empty');
+    search.addEventListener('input', () => {
+      const term = search.value.trim().toLocaleLowerCase('pt-BR');
+      let shown = 0;
+      episodes.forEach(card => {
+        const visible = card.dataset.title.includes(term);
+        card.hidden = !visible;
+        if (visible) shown++;
+      });
+      empty.style.display = shown ? 'none' : 'block';
+    });
+  </script>
+</body>
+</html>
